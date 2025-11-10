@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Night Vision V5</title>
+    <link rel="icon" href="/src/assets/logo.svg" />
+  </head>
+  <body class="bg-black text-white">
+    <!-- Header -->
+    <header class="absolute inset-x-0 top-0 z-50">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-start py-4">
+          <a href="/" class="block h-[var(--hero-height)]">
+            <img id="site-logo" src="/src/assets/logo.svg" alt="Night Vision" class="h-full w-auto" />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero" class="relative min-h-[--hero-height]" style="--hero-height: 72vh;">
+      <div class="relative h-[var(--hero-height)] overflow-hidden">
+        <img src="/src/assets/immersion-live.jpg" alt="Immersion live" class="absolute inset-0 h-full w-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-black/10"></div>
+        <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-full flex items-end pb-10">
+          <div>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight">Night Vision</h1>
+            <!-- Texte supprimé volontairement selon demande -->
+            <!-- <p class="mt-3 text-sm opacity-70">IMMERSION LIVE NIGHT VISION • LUMIÈRE ROUGE • EXPÉRIENCE PREMIUM</p> -->
+            <a href="#contact" class="mt-6 inline-block rounded-2xl bg-white/10 px-6 py-3 text-sm font-medium backdrop-blur transition hover:bg-white/20">Nous contacter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Immersion Live vignette (agrandie +25%) -->
+    <section class="py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-semibold mb-6">Immersion Live</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="rounded-2xl overflow-hidden bg-white/5 p-4">
+            <div class="immersion-thumb origin-center scale-125">
+              <img src="/src/assets/immersion-live.jpg" alt="Immersion live" class="w-full h-auto rounded-xl" />
+            </div>
+            <p class="mt-4 text-sm opacity-80">Découvrez l’expérience Immersion Live.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-semibold mb-6">Fiche contact</h2>
+        <form id="contact-form" class="grid gap-4" novalidate>
+          <!-- Nom Prénom -->
+          <div>
+            <label for="fullName" class="block text-sm font-medium">Nom Prénom</label>
+            <input id="fullName" name="fullName" type="text" required placeholder="Nom Prénom" class="mt-1 w-full rounded-md border border-white/20 bg-transparent px-3 py-2" />
+          </div>
+
+          <!-- Fonction occupé -->
+          <div>
+            <label for="role" class="block text-sm font-medium">Fonction occupé</label>
+            <input id="role" name="role" type="text" placeholder="Ex : Responsable événementiel" class="mt-1 w-full rounded-md border border-white/20 bg-transparent px-3 py-2" />
+          </div>
+
+          <!-- Capacité (numérique) -->
+          <div>
+            <label for="capacity" class="block text-sm font-medium">Capacité (en personnes)</label>
+            <input id="capacity" name="capacity" type="number" inputmode="numeric" min="1" step="1" required placeholder="Ex : 250" class="mt-1 w-full rounded-md border border-white/20 bg-transparent px-3 py-2" />
+          </div>
+
+          <!-- Téléphone (obligatoire) -->
+          <div>
+            <label for="phone" class="block text-sm font-medium">Téléphone</label>
+            <input id="phone" name="phone" type="tel" required pattern="^[0-9+().\-\s]{6,}$" placeholder="+33 6 12 34 56 78" class="mt-1 w-full rounded-md border border-white/20 bg-transparent px-3 py-2" />
+            <p class="mt-1 text-xs text-gray-400">Obligatoire. Formats acceptés : chiffres, +, (), -, espace.</p>
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label for="email" class="block text-sm font-medium">Email</label>
+            <input id="email" name="email" type="email" placeholder="vous@domaine.com" class="mt-1 w-full rounded-md border border-white/20 bg-transparent px-3 py-2" />
+          </div>
+
+          <button type="submit" class="mt-2 inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/10 px-4 py-2 hover:bg-white/20">Envoyer</button>
+        </form>
+
+        <p class="mt-4 text-xs opacity-60">En cliquant “Envoyer”, vos informations seront transmises par email aux destinataires configurés.</p>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
